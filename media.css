@@ -1,0 +1,226 @@
+        @media (max-width:1980px) {
+            .new-arrival .filter li {
+                padding: 90px;
+            }
+            .brand-list img {
+                padding: 90px;
+                padding-top: 0;
+                padding-bottom: 0;
+            }
+            .autumn h2 {
+                width: 100px;
+                padding: 0;
+                margin: 0;
+                padding: 0;
+                font-size: 100px;
+            }
+            .autumn p {
+                padding-bottom: 800px;
+                width: 100px;
+                letter-spacing: 10px;
+                font-size: 20px;
+                margin: 0;
+                font-size: 50px;
+            }
+            .hastags .trending-tags a {
+                text-decoration: none;
+                color: #000;
+                font-size: 40px;
+            }
+            .guide-text h3 {
+                font-size: 40px;
+            }
+            .guide-description p {
+                font-size: 40px;
+            }
+            .guide-text2 p {
+                font-size: 40px;
+            }
+            .item-blog img {
+                width: 500px;
+            }
+            .item-bolg-text p {
+                font-size: 40px;
+            }
+            .item-bolg-text h4 {
+                font-size: 40px;
+            }
+            .days p {
+                color: lightslategrey;
+                font-size: 20px;
+            }
+            .gender li {
+                width: 100%;
+                display: inline;
+                padding: 90px;
+                font-size: 35px;
+            }
+            .list-name {
+                font-size: 30px;
+            }
+            .list-forward img {
+                width: 30px;
+            }
+        }
+        
+        @media (max-width:999px) {
+            .navigation .navigation-left {
+                width: 30%;
+            }
+            .navigation .navigation-center {
+                width: 40%;
+            }
+            .navigation .navigation-right {
+                width: 30%;
+            }
+            .banner-text {
+                font-size: 60px;
+            }
+            .new-arrival .filter li {
+                padding: 40px;
+            }
+            .brand-list img {
+                padding: 40px;
+                padding-top: 0;
+                padding-bottom: 0;
+            }
+            .slider {
+                width: 100%;
+            }
+            .autumn h2 {
+                width: 100px;
+                padding: 0;
+                margin: 0;
+                padding: 0;
+                font-size: 80px;
+            }
+            .autumn p {
+                font-size: 40px;
+                padding: 0;
+                padding-bottom: 600px;
+                width: 100px;
+                letter-spacing: 10px;
+                margin: 0;
+            }
+            .hastags .trending-tags a {
+                text-decoration: none;
+                color: #000;
+                font-size: 25px;
+            }
+            .guide-text h3 {
+                font-size: 30px;
+            }
+            .guide-description p {
+                font-size: 30px;
+            }
+            .guide-text2 p {
+                font-size: 30px;
+            }
+            .item-blog img {
+                width: 300px;
+            }
+            .item-bolg-text p {
+                font-size: 20px;
+            }
+            .item-bolg-text h4 {
+                font-size: 25px;
+            }
+            .days p {
+                color: lightslategrey;
+                font-size: 20px;
+            }
+            .gender li {
+                width: 100%;
+                display: inline;
+                padding: 50px;
+                font-size: 20px;
+            }
+            .list-name {
+                font-size: 20px;
+            }
+            .list-forward img {
+                width: 20px;
+            }
+        }
+        
+        @media (max-width:767px) {
+            .navigation .navigation-left {
+                width: 100%;
+            }
+            .navigation .navigation-center {
+                width: 100%;
+            }
+            .navigation .navigation-right {
+                width: 100%;
+            }
+            .banner-text {
+                font-size: 30px;
+            }
+            .new-arrival .filter li {
+                padding: 10px;
+            }
+            .brand-list img {
+                padding: 20px;
+                padding-top: 0;
+                padding-bottom: 0;
+            }
+            .foryou-img img {
+                padding: 20px 30px 20px 30px;
+            }
+            .slider img {
+                padding: 0px;
+                margin: 0px;
+            }
+            .autumn h2 {
+                width: 100px;
+                padding: 0;
+                margin: 0;
+                padding: 0;
+                font-size: 30px;
+            }
+            .autumn p {
+                padding: 0;
+                padding-bottom: 250px;
+                width: 100px;
+                letter-spacing: 10px;
+                font-size: 20px;
+                margin: 0;
+            }
+            .hastags .trending-tags a {
+                text-decoration: none;
+                color: #000;
+                font-size: 15px;
+                font-weight: 900;
+            }
+            .blog-text {
+                font-size: 10px;
+            }
+            .guide-text h3 {
+                font-size: 15px;
+            }
+            .guide-description p {
+                font-size: 15px;
+            }
+            .guide-text2 p {
+                font-size: 15px;
+            }
+            .item-blog img {
+                width: 300px;
+            }
+            .item-bolg-text h4 {
+                font-size: 12px;
+            }
+            .item-bolg-text p {
+                font-size: 12px;
+            }
+            .days p {
+                color: lightslategrey;
+                font-size: 10px;
+            }
+            .gender li {
+                width: 100%;
+                display: inline;
+                padding: 25px;
+                font-size: 15px;
+            }
+        }

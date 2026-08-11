@@ -1,0 +1,914 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    border: 0;
+    max-width: 100%;
+    width: auto;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1500px;
+    display: flex;
+}
+
+.section-title {
+    display: block;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.section-title:after {
+    content: '';
+    width: 126px;
+    height: 10px;
+    background: url('./image/title-bg.png') no-repeat center center;
+    display: block;
+    margin: 0 auto;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.section-title h2 {
+    font-size: 18px;
+    line-height: 1.6;
+    letter-spacing: 4px;
+    color: #000;
+    padding: 0;
+    margin: 0;
+    padding-bottom: 10px;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    padding-left: 16px;
+    padding-right: 16px;
+    background-color: #dee3e7;
+}
+
+.header-left {
+    width: 30%;
+    padding: 5px;
+}
+
+.header-center {
+    background-color: rgb(254, 254, 254);
+    width: 40%;
+    text-align: center;
+}
+
+.header-right {
+    width: 30%;
+    text-align: right;
+    padding: 5px;
+}
+
+.home-banner {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 700px;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-item {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.banner-img {
+    font-family: "Bodoni Moda", serif;
+    font-size: 34px;
+    text-align-last: left;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.banner-img img {
+    width: 100%;
+    display: block;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    margin: auto;
+    color: rgb(140, 145, 151);
+    font-weight: 700;
+    max-width: 1000px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    font-size: 40px;
+    font-family: "Bodoni Moda", serif;
+    height: 100%;
+}
+
+.banner-action a {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 20px;
+    text-decoration: none;
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 50px;
+    color: #fff;
+    padding: 8px 30px 8px 30px;
+}
+
+.new-arrival {
+    padding-top: 27px;
+    padding-bottom: 27px;
+    font-size: 12px;
+    font-family: "Tenor Sans", sans-serif;
+    width: 100%;
+    text-align: center;
+    height: 100%;
+    letter-spacing: 10px;
+}
+
+.new-arrival .row {
+    width: 100%;
+}
+
+.new-arrival .filter {
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.new-arrival .filter li {
+    display: inline;
+    letter-spacing: 2px;
+    color: black;
+    padding: 10px;
+    list-style: none;
+    margin: 0;
+    width: 100%;
+}
+
+.row a {
+    text-decoration: none;
+}
+
+.new-arrival .filter li.active a {
+    color: red;
+}
+
+.new-arrival .list-item {
+    display: flex;
+    letter-spacing: 0;
+    padding: 20px;
+    width: 100%;
+    justify-content: center;
+}
+
+.new-arrival .list-item img {
+    padding: 10px;
+}
+
+.new-arrival .list-item h3 {
+    color: #DD8560;
+}
+
+.explore-item {
+    letter-spacing: 0;
+    font-size: medium;
+    text-align: center;
+}
+
+.explore-item a {
+    text-decoration: none;
+    color: #000;
+}
+
+.brand-list {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    width: 100%;
+}
+
+.brand-list img {
+    padding: 10px;
+    width: 100%;
+}
+
+.collection {
+    width: 100%;
+}
+
+.collection-img img {
+    width: 100%;
+}
+
+.collection-text {
+    font-size: 18px;
+    line-height: 1.6;
+    letter-spacing: 4px;
+    color: #000;
+    padding: 0;
+    margin: 0;
+    padding-bottom: 10px;
+    font-family: "Tenor Sans", sans-serif;
+    width: 100%;
+    text-align: center;
+}
+
+.colllection-img {
+    width: 100%;
+    padding-top: 25px;
+}
+
+.colllection-img img {
+    margin: auto;
+    padding-top: 20px;
+}
+
+.autumn-collection {
+    position: relative;
+}
+
+.autumn {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    margin: auto;
+    color: 333333;
+    font-weight: 500;
+    max-width: 1000px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    font-size: 35px;
+    font-family: "Bodoni Moda", serif;
+    height: 100%;
+}
+
+.autumn h2 {
+    width: 100px;
+    padding: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.autumn p {
+    padding: 0;
+    padding-bottom: 250px;
+    width: 100px;
+    letter-spacing: 10px;
+    font-size: 20px;
+    margin: 0;
+}
+
+.just-for-you .section-title h2 {
+    padding-top: 50px;
+}
+
+.foryou-img img {
+    padding: 20px 30px 20px 30px;
+}
+
+.slider {
+    display: flex;
+    width: 100%;
+}
+
+.slider img {
+    justify-content: center;
+    margin: 0;
+    padding: 0px;
+}
+
+.slider p {
+    font-size: 12px;
+    font-family: "Tenor Sans", sans-serif;
+    width: 100%;
+    text-align: center;
+    letter-spacing: 0px;
+}
+
+.slider h3 {
+    width: 100%;
+    padding: 20px;
+    color: #DD8560;
+    padding-top: 0px;
+    text-align: center;
+    padding-bottom: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.slider-logo {
+    display: flex;
+    justify-content: center;
+}
+
+.trending-title {
+    width: 100%;
+    text-align: center;
+    letter-spacing: 10px;
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+.trending {
+    width: 100%;
+}
+
+.hastags .trending-tags a {
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+}
+
+.trending-tags .tag-of-year {
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.trending-tags .tag-of-year li {
+    display: inline;
+    list-style: none;
+    width: 100%;
+    padding: 10px;
+}
+
+.trending-tags .tag-of-year1 {
+    text-align: center;
+}
+
+.trending-tags .tag-of-year1 li {
+    display: inline;
+    list-style: none;
+    width: 100%;
+    padding: 5px;
+}
+
+.order {
+    width: 100%;
+}
+
+.shipping {
+    width: 100%;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.shipping .fashion {
+    width: 100%;
+    justify-content: center;
+}
+
+.shipping p {
+    font-size: 20px;
+}
+
+.description3 {
+    width: 100%;
+    display: flex;
+}
+
+.description4 {
+    width: 100%;
+    display: flex;
+}
+
+.item-list {
+    letter-spacing: 0;
+    padding: 0;
+    width: 50%;
+    text-align: center;
+}
+
+.item-list img {
+    text-align: center;
+    width: 50%;
+}
+
+.item-list p {
+    text-align: center;
+    font-size: 15px;
+}
+
+.rope {
+    width: 100%;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.social-media {
+    width: 100%;
+}
+
+.media {
+    width: 100%;
+    font-size: 25px;
+    text-align: center;
+}
+
+.media-img {
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    width: 100%;
+}
+
+.media-img img {
+    padding: 10px;
+}
+
+.social-accounts {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.social-accounts img {
+    padding: 30px;
+}
+
+.contact {
+    width: 100%;
+    text-align: center;
+    padding-top: 0;
+    padding-bottom: 20px;
+}
+
+.about-us {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.about-us a {
+    text-decoration: none;
+    padding: 10px;
+    color: #000;
+    padding-right: 40px;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    background-color: slategray;
+    padding: 10px;
+}
+
+.change-pages {
+    width: 100%;
+    display: flex;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.change-pages a {
+    padding: 2px;
+    text-decoration: none;
+    color: #000;
+}
+
+.change-pages button {
+    padding: 10px;
+    font-size: 10px;
+    border-radius: 20px;
+}
+
+
+/*page-2 start from here*/
+
+.blog {
+    width: 100%;
+    text-align: center;
+    letter-spacing: 10px;
+    font-size: 15px;
+    padding-top: 50px;
+}
+
+.blog-nav ul li {
+    width: 100%;
+    display: inline;
+    letter-spacing: 0;
+    justify-content: center;
+}
+
+.blog-nav a {
+    text-decoration: none;
+    background-color: rgb(214, 210, 210);
+    color: #fff;
+    padding: 5px 5px;
+    border-radius: 15px;
+    margin-right: 0px;
+    color: #000;
+}
+
+.blog-banner {
+    width: 100%;
+}
+
+.blog-img {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.blog-img img {
+    width: 100%;
+}
+
+.blog-text {
+    width: 100%;
+    display: flex;
+    position: absolute;
+    overflow: hidden;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    color: #fff;
+    padding: 20px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.sub-title {
+    width: 100%;
+    display: flex;
+}
+
+.sub-title .left {
+    width: 70%;
+    text-align: left;
+}
+
+.sub-title .right {
+    width: 30%;
+    padding-right: 30px;
+    text-align: right;
+}
+
+.sub-title .left a {
+    text-decoration: none;
+    color: #000;
+}
+
+.sub-title .left li {
+    text-decoration: none;
+    display: inline;
+    border-radius: 7px;
+    padding: 5px;
+    background-color: rgb(213, 217, 217);
+}
+
+.sub-title .left ul {
+    margin-top: 0;
+}
+
+.sub-title .right p {
+    font-size: 20px;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.load-more {
+    text-align: center;
+    width: 100%;
+    padding: 20px 30px 0 0;
+}
+
+.load-more a {
+    text-decoration: none;
+    color: #000;
+    padding: 20px;
+    border: 1px solid #000;
+}
+
+
+/*page3 start from here*/
+
+.guide {
+    width: 100%;
+}
+
+.guide-img img {
+    width: 100%;
+}
+
+.guide-text h3 {
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+}
+
+.guide-description p {
+    padding: 0px 10px;
+    font-size: 20px;
+}
+
+.guide {
+    width: 100%;
+}
+
+.guide-img2 img {
+    width: 100%;
+    padding: 20px;
+}
+
+.guide-text2 p {
+    padding: 0px 10px;
+    font-size: 15px;
+}
+
+.guide-text2 b {
+    color: #DD8560;
+}
+
+.guide-tags {
+    display: flex;
+    width: 100%;
+}
+
+.guide-tags p {
+    width: 100%;
+    padding: 10px;
+}
+
+
+/*page4 start from here*/
+
+.blog-description {
+    display: flex;
+    width: 100%;
+}
+
+.item-blog {
+    padding: 0 20px 0 20px;
+    margin: 0;
+}
+
+.item-blog img {
+    width: 200px;
+    margin: 0;
+    padding: 0;
+}
+
+.item-bolg-text h4 {
+    font-size: 15px;
+}
+
+.item-bolg-text p {
+    font-size: 14px;
+    padding: 0;
+}
+
+.days p {
+    color: lightslategrey;
+    font-size: 5px;
+}
+
+
+/*page5 start from here*/
+
+.newmenu {
+    width: 100%;
+}
+
+.gender ul {
+    text-align: center;
+    padding: 0;
+}
+
+.gender li {
+    width: 100%;
+    display: inline;
+    padding: 25px;
+}
+
+.gender a {
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    font-weight: 900;
+    color: #000;
+}
+
+.menu-list {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+
+.list-name {
+    width: 50%;
+    align-items: center;
+    padding: 5px;
+    padding-right: 60px;
+    padding-left: 50px;
+}
+
+.list-name dt {
+    padding: 10px;
+    font-weight: 800;
+}
+
+.list-name a {
+    text-decoration: none;
+    padding: 10px;
+    color: #000;
+}
+
+.list-forward {
+    width: 50%;
+    padding: 5px;
+    padding-left: 50px;
+}
+
+.list-forward dt {
+    padding: 13px;
+}
+
+.call {
+    width: 100%;
+}
+
+.name-us {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.name-us .row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.call-img img {
+    padding: 5px;
+    width: 50px;
+}
+
+.call-num {
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.location {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+.location img {
+    width: 50px;
+}
+
+.location p {
+    padding-left: 10px;
+    font-size: 30px;
+}
+
+.social-accountsm {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+.social-accountsm img {
+    padding: 20px;
+}
+
+
+/*page6 start from here*/
+
+.apparel-list {
+    font-size: 20px;
+}
+
+.menu-list1 {
+    display: flex;
+    width: 100%;
+}
+
+.apparel-img {
+    padding-top: 20px;
+}
+
+.apparel-img img {
+    width: 30px;
+    padding-bottom: 10px;
+}
+
+
+/*page7 start from here*/
+
+.newmenu1 {
+    background-color: slategray;
+    padding: 10px;
+}
+
+.cart {
+    letter-spacing: 5px;
+    font-weight: 100;
+}
+
+.bags p {
+    width: 100%;
+    height: 225px;
+    color: slategray;
+    text-align: center;
+}
+
+.shoping-bags {
+    padding-top: 200px;
+    align-items: center;
+}
+
+.cotinue-shopping {
+    width: 100%;
+}
+
+.click-on-shopping {
+    width: 100%;
+    background-color: #000000;
+}
+
+.click-on-shopping li {
+    display: inline-flex;
+}
+
+.click-on-shopping p {
+    text-transform: uppercase;
+    color: #fff;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+
+/*page8 start from here*/
+
+.lamerei {
+    width: 100%;
+}
+
+.lamerei-img {
+    padding: 10px;
+}
+
+.lamerei-amount ul {
+    padding-left: 0;
+    text-decoration: none;
+}
+
+.lamerei-amount li {
+    display: inline;
+}
+
+.lamerei-amount li button {
+    border-radius: 50%;
+}
+
+.lamerei-text h3 {
+    padding-bottom: 0px;
+}
